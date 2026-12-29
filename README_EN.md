@@ -1,3 +1,7 @@
+
+[![Release](https://img.shields.io/github/v/release/Umineko1993/x265_vc18?include_prereleases)](https://github.com/Umineko1993/x265_vc18/releases/latest)
+[![License: GPL3.0](https://img.shields.io/badge/license-GPLv3-blue)](LICENSE)
+
 # x265
 
 Building x265 ( https://github.com/Multicorewareinc/x265 )
